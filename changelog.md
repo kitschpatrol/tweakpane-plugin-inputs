@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [1.0.4-fork.3] - 2026-12-02
+
+### Documentation
+
+- Simplify the pull request guidance and document chagent's role in maintaining the changelog.
+
+### Maintenance
+
+- Update the development package manager to pnpm 12.25.1.
+- Update `kitschpatrol/github-action-skill-to-pr` to v1.3.1 in the automated dependency-update workflow.
+- Add `.claude/skills` to the pnpm workspace's configured skill directories.
+- Update chagent, Vite, Vitest, Sass, and `@kitschpatrol/shared-config`, adopt Stylelint 18, and remove redundant local lint overrides.
+
 ## [1.0.4-fork.2] - 2026-11-11
 
 ### Added
@@ -118,3 +133,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [1.0.4-beta.5]: https://github.com/kitschpatrol/tweakpane-plugin-inputs/compare/1.0.4-beta.4...1.0.4-beta.5
 [1.0.4-fork.1]: https://github.com/kitschpatrol/tweakpane-plugin-inputs/compare/1.0.4-beta.5...1.0.4-fork.1
 [1.0.4-fork.2]: https://github.com/kitschpatrol/tweakpane-plugin-inputs/compare/1.0.4-fork.1...1.0.4-fork.2
+[1.0.4-fork.3]: https://github.com/kitschpatrol/tweakpane-plugin-inputs/compare/1.0.4-fork.2...1.0.4-fork.3
